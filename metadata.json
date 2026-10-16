@@ -1,0 +1,6 @@
+{
+  "name": "MUCİZ-E-Y-Z-A v1.0 SOVEREIGN",
+  "description": "Ahilik Modeli Etik Akademi, Master Reji Konsolu, 41 Resmî Domain Federasyonu (@mucizework), Bağımsız mucizeFM Sanal Radyosu ve PRO DJ Masası",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
